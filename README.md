@@ -37,7 +37,7 @@ You will need to have Node.js and npm (Node Package Manager) installed.
 
 1. **Clone the repository** (or download the source code):
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/therahilshaikh/study-planner.git
 cd study-planner
 ```
 
